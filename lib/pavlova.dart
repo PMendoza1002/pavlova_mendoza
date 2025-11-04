@@ -6,7 +6,7 @@ class Pavlova extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar( title: Text('Basio_Activity 1'
+      appBar: AppBar( title: Text('Mendoza_Activity 1'
         ),
       ),
       body: Column(
